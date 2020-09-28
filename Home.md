@@ -1,3 +1,5 @@
+Short link to this page: shorturl.at/twOUY
+
 # Welcome to the Bootstrap One Day Bootcamp!
 
 First, download and extract the following zip file:
