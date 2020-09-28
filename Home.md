@@ -4,9 +4,9 @@ It is now time to slide into the end of the day.
 
 The labs in this course are top notch. You may not get time to do all of them. In my opinion, the best of the bunch are:
 
-Lab 3: Working with Grids
-Lab 5: Working with NAV
-Lab 6: Building the site
+* Lab 3: Working with Grids
+* Lab 5: Working with NAV
+* Lab 6: Building the site
 
 If you do just those three labs, you'll have a good understanding of responsive design with grids, and you'll also see how a variety of pieces can fit together to create a responsive web page with a nice navigation structure and content.
 
