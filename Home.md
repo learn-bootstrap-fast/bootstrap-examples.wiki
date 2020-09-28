@@ -12,8 +12,8 @@ If you do just those three labs, you'll have a good understanding of responsive 
 
 Please add me on Twitter or subscribe on youtube!
 
-www.twitter.com/cameronmcnz
-www.youtube.com/user/potemcam
+* www.twitter.com/cameronmcnz
+* www.youtube.com/user/potemcam
 
 I'm also active on StackOverflow, so don't ever be afraid to tag me on a question on that site.
 
