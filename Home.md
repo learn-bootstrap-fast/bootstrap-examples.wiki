@@ -1,6 +1,6 @@
 ## Quiz 3 and Evals
 
-See if you can find **Quiz 3** in your download and tackle that. Let's take that up at 2:10.
+See if you can find **`08 third quiz.html`** in your download and tackle that. Let's take that up at 2:10.
 
 Also, they ask you fill out a course feedback form. If you could say a few kind words, it'd be appreciated:
 
