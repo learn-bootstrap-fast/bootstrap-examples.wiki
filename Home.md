@@ -35,6 +35,20 @@ Here's how the day looks:
 6. Layout an App
 7. jQuery
 
+## Bootstrap Stuff
+
+Here's the full download of the entire Bootstrap 5 build:
+
+https://github.com/twbs/bootstrap/archive/v5.0.0-alpha1.zip
+
+Here's the Bootstrap Tutorial:
+
+https://v5.getbootstrap.com/docs/5.0/getting-started/introduction/
+
+Here's a bunch of Bootstrap examples:
+
+https://v5.getbootstrap.com/docs/5.0/examples/
+
 ## Sass Prep
 
 We may play with Sass a little. Check out this video, find the `07 saas-variables-mixins.html` file in your download and play with mixins and variables on https://www.sassmeister.com/
