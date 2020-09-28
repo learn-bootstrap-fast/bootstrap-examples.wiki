@@ -41,6 +41,8 @@ We may play with Sass a little. Check out this video, find the `07 saas-variable
 
 [![Sass Variables Example](http://img.youtube.com/vi/pj5nZTsWbw0/0.jpg)](http://www.youtube.com/watch?v=pj5nZTsWbw0 "Sass Variables Example")
 
+## Suggested Reading
+
 Here are a few articles on web page performance that deal with CSS, JavaScript, page weight and load times.
 
 [How to solve JavaScript performance issues](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Easy-JavaScript-performance-optimization-tips-for-a-speedy-site)
