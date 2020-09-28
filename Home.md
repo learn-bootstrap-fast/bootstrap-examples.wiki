@@ -17,6 +17,8 @@ You never get it unless you ask!
 
 We will pick up again at **2:10**
 
+## About REM
+
 > For readers unfamiliar with the rem unit (standing for “root em”), it provides a way to specify lengths as fractions of the root element’s font size. In practical terms, this almost always means the font size of the <html> element. The most obvious use for rem is replacing em to protect inner element font sizes from being changed by outer elements, thus avoiding the classic nested em scaling problem. But rem effectively operates as a custom adjustable unit, so it can be useful for other things too.
 https://css-tricks.com/theres-more-to-the-css-rem-unit-than-font-sizing
 
