@@ -35,6 +35,8 @@ Here's how the day looks:
 6. Layout an App
 7. jQuery
 
+## Sass Prep
+
 We may play with Sass a little. Check out this video, find the `07 saas-variables-mixins.html` file in your download and play with mixins and variables on https://www.sassmeister.com/
 
 [![Sass Variables Example](http://img.youtube.com/vi/pj5nZTsWbw0/0.jpg)](http://www.youtube.com/watch?v=pj5nZTsWbw0 "Sass Variables Example")
