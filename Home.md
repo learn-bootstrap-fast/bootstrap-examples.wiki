@@ -15,7 +15,7 @@ One thing I always suggest is mentioning any other courses you'd be interested i
 
 You never get it unless you ask!
 
-We will pick up again at 2:10
+We will pick up again at **2:10**
 
 ## Lunch and Learn!
 
