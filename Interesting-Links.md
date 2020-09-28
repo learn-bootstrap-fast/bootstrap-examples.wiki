@@ -1,0 +1,12 @@
+Here are a few articles on web page performance that deal with CSS, JavaScript, page weight and load times.
+
+[How to solve JavaScript performance issues](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Easy-JavaScript-performance-optimization-tips-for-a-speedy-site)
+
+[Don't let CSS selectors destroy your DOM completion time](https://www.theserverside.com/tip/CSS-performance-optimization-in-5-easy-steps)
+
+[How to reduce page weight and improve web page performance](https://www.theserverside.com/tip/5-tips-to-reduce-webpage-weight-and-improve-user-experience)
+
+[Top 3 Web Page Performance Issues](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Top-3-website-performance-issues-and-how-to-fix-them)
+
+[The most important web page metrics to monitor](https://www.theserverside.com/feature/6-top-webpage-performance-metrics-to-monitor)
+
