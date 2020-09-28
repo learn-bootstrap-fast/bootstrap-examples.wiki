@@ -1,3 +1,22 @@
+## Quiz 3 and Evals
+
+See if you can find **Quiz 3** in your download and tackle that. Let's take that up at 2:10.
+
+Also, they ask you fill out a course feedback form. If you could say a few kind words, it'd be appreciated:
+
+https://www.webagesolutions.com/eval
+
+Class code: 423846-2266
+
+One thing I always suggest is mentioning any other courses you'd be interested in. 
+* Maybe a more in depth, Advanced Bootstrap course? 
+* Maybe a one day deep-dive on jQuery? 
+* Maybe the ins and outs of Git and GitHub?
+
+You never get it unless you ask!
+
+We will pick up again at 2:10
+
 ## Lunch and Learn!
 
 We have so much material to cover today, you'll need to use all of your lunch hour to do labs. Sorry.
