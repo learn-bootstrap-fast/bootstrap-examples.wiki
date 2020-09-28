@@ -15,7 +15,7 @@ https://v5.getbootstrap.com/docs/5.0/examples/
 
 ## Some math review
 
-[![minus one over twelve](http://img.youtube.com/vi/jcKRGpMiVTw/0.jpg)](http://www.youtube.com/watch?v=jcKRGpMiVTw "The sum of all positive numbers")
+[![minus one over twelve](http://img.youtube.com/vi/w-I6XTVZXww/0.jpg)](http://www.youtube.com/watch?v=w-I6XTVZXww "The sum of all positive numbers")
 
 
 ## Other stuff
