@@ -10,3 +10,4 @@ Here are a few articles on web page performance that deal with CSS, JavaScript, 
 
 [The most important web page metrics to monitor](https://www.theserverside.com/feature/6-top-webpage-performance-metrics-to-monitor)
 
+[![Sass Variables Example](http://img.youtube.com/vi/pj5nZTsWbw0/0.jpg)](http://www.youtube.com/watch?v=pj5nZTsWbw0 "Sass Variables Example")
