@@ -1,6 +1,3 @@
-## Some math review
-
-[![minus one over twelve](http://img.youtube.com/vi/jcKRGpMiVTw/0.jpg)](http://www.youtube.com/watch?v=jcKRGpMiVTw "The sum of all positive numbers")
 
 ## Bootstrap Stuff
 
@@ -15,6 +12,11 @@ https://v5.getbootstrap.com/docs/5.0/getting-started/introduction/
 Here's a bunch of Bootstrap examples:
 
 https://v5.getbootstrap.com/docs/5.0/examples/
+
+## Some math review
+
+[![minus one over twelve](http://img.youtube.com/vi/jcKRGpMiVTw/0.jpg)](http://www.youtube.com/watch?v=jcKRGpMiVTw "The sum of all positive numbers")
+
 
 ## Other stuff
 
