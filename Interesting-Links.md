@@ -1,3 +1,7 @@
+## Some math review
+
+[![minus one over twelve](http://img.youtube.com/vi/jcKRGpMiVTw/0.jpg)](http://www.youtube.com/watch?v=jcKRGpMiVTw "The sum of all positive numbers")
+
 ## Bootstrap Stuff
 
 Here's the full download of the entire Bootstrap 5 build:
