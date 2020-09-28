@@ -1,3 +1,17 @@
+## Lunch and Learn!
+
+We have so much material to cover today, you'll need to use all of your lunch hour to do labs. Sorry.
+
+Give the first three labs a try. What you don't finish today, you can always finish up in the evening or later this week. You are allowed to eat lunch.
+
+* Lab 1: Introduction to Bootstrap
+* Lab 2: Basic Responsive Design Concepts
+* Lab 3: The Grid Layout
+
+We will reconvene at 1pm with some lecture, some demos, some quizzes and more labs!
+
+
+
 Short link to this page: shorturl.at/twOUY
 
 # Welcome to the Bootstrap One Day Bootcamp!
