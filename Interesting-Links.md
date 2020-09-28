@@ -1,3 +1,11 @@
+Here's the full download of the entire Bootstrap 5 build:
+
+https://github.com/twbs/bootstrap/archive/v5.0.0-alpha1.zip
+
+Here's the Bootstrap Tutorial:
+
+
+
 Here are a few articles on web page performance that deal with CSS, JavaScript, page weight and load times.
 
 [How to solve JavaScript performance issues](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Easy-JavaScript-performance-optimization-tips-for-a-speedy-site)
